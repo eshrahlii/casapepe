@@ -1,1 +1,206 @@
-<!-- placeholder -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASA PEPE | Menu</title>
+<meta name="description" content="CASA PEPE menu: specialty coffee, matcha and refreshers.">
+<meta name="theme-color" content="#0A3B40">
+<style>
+:root{
+  --cp-bg:#0A3B40;
+  --cp-gold:#C9A24E;
+  --cp-gold-line:rgba(201,162,78,.55);
+  --cp-ink:#E4F6F6;
+  --cp-ink-dim:rgba(228,246,246,.82);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;background:var(--cp-bg);color:var(--cp-ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.35;-webkit-font-smoothing:antialiased;
+}
+.cp-wrap{max-width:1140px;margin:0 auto;padding:26px 20px 40px}
+.cp-head{text-align:center;padding:4px 0 20px;border-bottom:1px solid var(--cp-gold-line)}
+.cp-mark{width:60px;height:60px;color:var(--cp-gold);display:block;margin:0 auto 8px}
+.cp-title{
+  font-family:Georgia,"Times New Roman",Times,serif;font-weight:400;
+  letter-spacing:.11em;font-size:clamp(2rem,10.5vw,3.5rem);line-height:1.04;
+  margin:0;color:var(--cp-gold);
+}
+.cp-sub{
+  margin:.75rem 0 0;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--cp-ink-dim);
+}
+.cp-cols{margin-top:24px;column-gap:36px}
+@media (min-width:680px){.cp-cols{column-count:2}}
+@media (min-width:1000px){.cp-cols{column-count:3}}
+.cp-sec{break-inside:avoid;page-break-inside:avoid;margin:0 0 28px}
+.cp-h{
+  font-size:.95rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--cp-gold);margin:0 0 .35rem;padding-bottom:.45rem;
+  border-bottom:1px solid var(--cp-gold-line);
+}
+.cp-list{list-style:none;margin:0;padding:0}
+.cp-item{display:flex;align-items:baseline;gap:.5rem;padding:.28rem 0}
+.cp-name{flex:0 1 auto;min-width:0}
+.cp-lead{flex:1 1 auto;min-width:1rem;border-bottom:1px dotted var(--cp-gold-line);transform:translateY(-.22em)}
+.cp-price{
+  flex:0 0 auto;color:var(--cp-gold);font-weight:600;
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;
+}
+.cp-foot{
+  margin-top:14px;padding-top:18px;border-top:1px solid var(--cp-gold-line);
+  text-align:center;color:var(--cp-gold);font-family:Georgia,"Times New Roman",Times,serif;
+  letter-spacing:.28em;font-size:.8rem;text-transform:uppercase;
+}
+@media print{
+  body{background:#fff;color:#111}
+  .cp-title,.cp-h,.cp-price,.cp-foot{color:#7a5c14}
+  .cp-sub{color:#333}
+}
+</style>
+</head>
+<body>
+  <div class="cp-wrap">
+    <header class="cp-head">
+      <svg class="cp-mark" viewBox="0 0 120 120" role="img" aria-label="CASA PEPE">
+        <g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M78 50c15 2 21 10 21 21s-9 19-21 21"/>
+          <path d="M44 52c-10 3-16 9-20 17 6 2 11 1 15-3"/>
+          <path d="M46 46h28c0 9 8 11 8 23 0 13-9 19-22 19s-22-6-22-19c0-12 8-14 8-23z"/>
+          <path d="M53 46V36h14v10"/>
+          <path d="M47 36c4-6 22-6 26 0"/>
+          <path d="M60 36v-8"/>
+          <circle cx="60" cy="23" r="4.5"/>
+        </g>
+      </svg>
+      <h1 class="cp-title">CASA PEPE</h1>
+      <p class="cp-sub">Specialty Coffee &middot; Matcha &middot; Refreshers</p>
+    </header>
+    <main class="cp-cols">
+      <section class="cp-sec">
+        <h2 class="cp-h">MOJITO</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Strawberry Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Cherry Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Classic Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Blueberry Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Mango Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Passionfruit Mojito</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">REFRESHERS &amp; SMOOTHIES</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Passionfruit</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Strawberry</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Blueberry</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Mango</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Pina Colada</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Banana Blast</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Mint Lemonade</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">90</span></li>
+        <li class="cp-item"><span class="cp-name">Strawberry Cream</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Orange</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Guava</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Lemonade</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">80</span></li>
+        <li class="cp-item"><span class="cp-name">Pink Lemonade</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Icy Blue Lemonade</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">V60</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Ethiopian</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">350</span></li>
+        <li class="cp-item"><span class="cp-name">Colombian</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">450</span></li>
+        <li class="cp-item"><span class="cp-name">Blend</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">300</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">ICED COFFEE</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Iced Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Iced Americano</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Iced Mocha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Iced Spanish Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Iced Salted Caramel Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Iced Caramel Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Iced White Mocha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">HOT COFFEE</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Espresso</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">75</span></li>
+        <li class="cp-item"><span class="cp-name">Macchiato</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">80</span></li>
+        <li class="cp-item"><span class="cp-name">Americano</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">75</span></li>
+        <li class="cp-item"><span class="cp-name">Cortado</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Flat White</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Cappuccino</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Mocha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Spanish Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Salted Caramel Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Caramel Latte</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">White Mocha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">HOT DRINKS</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Turkish Coffee</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">60</span></li>
+        <li class="cp-item"><span class="cp-name">Tea</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">50</span></li>
+        <li class="cp-item"><span class="cp-name">Anise</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">50</span></li>
+        <li class="cp-item"><span class="cp-name">Water</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">25</span></li>
+        <li class="cp-item"><span class="cp-name">Turkish Stuff</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">25</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">MATCHA</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Strawberry Matcha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">230</span></li>
+        <li class="cp-item"><span class="cp-name">Mango Matcha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">230</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">FRAPPES</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Mocha</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Chocolate</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Pistachio</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Caramel</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">130</span></li>
+        <li class="cp-item"><span class="cp-name">Oreo</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        <li class="cp-item"><span class="cp-name">Lotus</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">150</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">ICED TEA</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Passionfruit Iced Tea</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Blueberry Iced Tea</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Mango Iced Tea</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">120</span></li>
+        <li class="cp-item"><span class="cp-name">Classic Iced Tea</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">HOT CHOCOLATE</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Classic Belgian Chocolate</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">200</span></li>
+        <li class="cp-item"><span class="cp-name">Matcha White Chocolate</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">200</span></li>
+        <li class="cp-item"><span class="cp-name">Cinnamon White Chocolate</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">200</span></li>
+        </ul>
+      </section>
+      <section class="cp-sec">
+        <h2 class="cp-h">DESSERT</h2>
+        <ul class="cp-list">
+        <li class="cp-item"><span class="cp-name">Molten Cake</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        <li class="cp-item"><span class="cp-name">Cheesecake</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">90</span></li>
+        <li class="cp-item"><span class="cp-name">Fudge Cake</span><span class="cp-lead" aria-hidden="true"></span><span class="cp-price">100</span></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="cp-foot">CASA PEPE</footer>
+  </div>
+</body>
+</html>
