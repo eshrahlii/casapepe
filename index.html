@@ -55,6 +55,17 @@ body{
   text-align:center;color:var(--cp-gold);font-family:Georgia,"Times New Roman",Times,serif;
   letter-spacing:.28em;font-size:.8rem;text-transform:uppercase;
 }
+.cp-loc{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  margin-top:1.15rem;min-height:48px;padding:.72rem 1.8rem;
+  border:1px solid var(--cp-gold);border-radius:2px;
+  color:var(--cp-gold);text-decoration:none;
+  font-size:1rem;letter-spacing:.04em;line-height:1;
+  -webkit-tap-highlight-color:transparent;
+}
+.cp-loc svg{width:18px;height:18px;flex:0 0 auto}
+.cp-loc:hover,.cp-loc:focus{background:rgba(201,162,78,.12)}
+.cp-loc:focus-visible{outline:2px solid var(--cp-gold);outline-offset:2px}
 @media print{
   body{background:#fff;color:#111}
   .cp-title,.cp-h,.cp-price,.cp-foot{color:#7a5c14}
@@ -79,6 +90,10 @@ body{
       </svg>
       <h1 class="cp-title">CASA PEPE</h1>
       <p class="cp-sub">Specialty Coffee &middot; Matcha &middot; Refreshers</p>
+      <a class="cp-loc" href="https://maps.google.com/?cid=17674570670925354488" target="_blank" rel="noopener" lang="ar" dir="rtl">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6c-3.9 0-7 3.1-7 7 0 5.1 6.2 11.6 6.5 11.9a.7.7 0 0 0 1 0c.3-.3 6.5-6.8 6.5-11.9 0-3.9-3.1-7-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="currentColor"/></svg>
+        <span>الموقع</span>
+      </a>
     </header>
     <main class="cp-cols">
       <section class="cp-sec">
