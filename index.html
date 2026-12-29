@@ -66,10 +66,14 @@ body{
 .cp-loc svg{width:18px;height:18px;flex:0 0 auto}
 .cp-loc:hover,.cp-loc:focus{background:rgba(201,162,78,.12)}
 .cp-loc:focus-visible{outline:2px solid var(--cp-gold);outline-offset:2px}
+.cp-addr{
+  margin:.7rem auto 0;max-width:34ch;
+  font-size:.95rem;line-height:1.55;color:var(--cp-gold);
+}
 @media print{
   body{background:#fff;color:#111}
   .cp-title,.cp-h,.cp-price,.cp-foot{color:#7a5c14}
-  .cp-sub{color:#333}
+  .cp-sub,.cp-addr{color:#333}
 }
 </style>
 </head>
@@ -94,6 +98,7 @@ body{
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.6c-3.9 0-7 3.1-7 7 0 5.1 6.2 11.6 6.5 11.9a.7.7 0 0 0 1 0c.3-.3 6.5-6.8 6.5-11.9 0-3.9-3.1-7-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z" fill="currentColor"/></svg>
         <span>الموقع</span>
       </a>
+      <p class="cp-addr" lang="ar" dir="rtl">بجوار نادي رويال، تقاطع شارع التسعين، النصر، القاهرة</p>
     </header>
     <main class="cp-cols">
       <section class="cp-sec">
