@@ -6,6 +6,8 @@
 <title>CASA PEPE | Menu</title>
 <meta name="description" content="CASA PEPE menu: specialty coffee, matcha and refreshers.">
 <meta name="theme-color" content="#0A3B40">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ar" href="ar.html">
 <style>
 :root{
   --cp-bg:#0A3B40;
@@ -75,9 +77,20 @@ body{
   .cp-title,.cp-h,.cp-price,.cp-foot{color:#7a5c14}
   .cp-sub,.cp-addr{color:#333}
 }
+
+.cp-lang{
+  position:fixed;top:12px;inset-inline-end:12px;z-index:9;
+  border:1px solid var(--cp-gold-line);border-radius:999px;
+  padding:.4rem .85rem;font-size:.8rem;letter-spacing:.02em;
+  color:var(--cp-gold);text-decoration:none;background:rgba(10,59,64,.92);
+  -webkit-tap-highlight-color:transparent;
+}
+.cp-lang:hover,.cp-lang:focus{background:rgba(201,162,78,.15)}
+.cp-lang:focus-visible{outline:2px solid var(--cp-gold);outline-offset:2px}
 </style>
 </head>
 <body>
+  <a class="cp-lang" href="ar.html" lang="ar" hreflang="ar">العربية</a>
   <div class="cp-wrap">
     <header class="cp-head">
       <svg class="cp-mark" viewBox="0 0 100 100" role="img" aria-label="CASA PEPE">
@@ -235,4 +248,3 @@ body{
   </div>
 </body>
 </html>
-
